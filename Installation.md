@@ -1,1 +1,1 @@
-## This is the installation page##
+## This is the installation page.
